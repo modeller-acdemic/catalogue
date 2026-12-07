@@ -8,6 +8,10 @@ The underlying Luminate data are proprietary and are therefore not included. The
 
 ## Breakdown of each file
 
+### `Model Specification.docx`
+
+Describes the Bayesian model used in the paper, including the response variable, the linear predictor, the priors and the rationale for estimation using INLA.
+
 ### `Model Diagnostics and Robustness.docx`
 
 Provides the supplementary discussion of the prior predictive check, posterior predictive check and robustness assessment. This repository includes the document and the files associated with its prior and posterior predictive checks.
